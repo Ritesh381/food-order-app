@@ -1,0 +1,21 @@
+INSERT INTO restaurant (name, location, rating) VALUES ('Urban Bites', 'Downtown', 4.5);
+INSERT INTO restaurant (name, location, rating) VALUES ('Spice Route', 'Midtown', 4.2);
+INSERT INTO restaurant (name, location, rating) VALUES ('Green Bowl', 'Uptown', 4.0);
+INSERT INTO restaurant (name, location, rating) VALUES ('Coastal Catch', 'Harbor', 4.6);
+INSERT INTO restaurant (name, location, rating) VALUES ('Fire Grill', 'West End', 4.1);
+INSERT INTO restaurant (name, location, rating) VALUES ('Bella Italia', 'East Side', 4.3);
+INSERT INTO restaurant (name, location, rating) VALUES ('Sakura House', 'Market Street', 4.4);
+INSERT INTO restaurant (name, location, rating) VALUES ('Taco Trail', 'Central', 4.0);
+INSERT INTO restaurant (name, location, rating) VALUES ('Veggie Vibe', 'South Park', 3.9);
+INSERT INTO restaurant (name, location, rating) VALUES ('Brew & Bake', 'Old Town', 4.2);
+
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Classic Burger', 9.99, 'Main', 1);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Chicken Tikka', 12.50, 'Main', 2);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Quinoa Bowl', 10.00, 'Main', 3);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Grilled Salmon', 15.75, 'Main', 4);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('BBQ Ribs', 14.25, 'Main', 5);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Margherita Pizza', 11.50, 'Main', 6);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Sushi Platter', 18.00, 'Main', 7);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Street Tacos', 8.75, 'Main', 8);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Vegan Wrap', 9.25, 'Main', 9);
+INSERT INTO menu_item (item_name, price, category, restaurant_id) VALUES ('Latte & Croissant', 7.50, 'Combo', 10);
